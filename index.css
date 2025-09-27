@@ -1,0 +1,25 @@
+.sparkle {
+  position: fixed;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #facc15, #fcd34d);
+  pointer-events: none;
+  animation: sparkle-fade 0.8s ease-out forwards;
+  z-index: 9999;
+}
+
+@keyframes sparkle-fade {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2);
+  }
+}
+
+.dark .sparkle {
+  background: radial-gradient(circle, #ffffff, #a3e635);
+}
